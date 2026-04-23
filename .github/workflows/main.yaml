@@ -3,7 +3,7 @@ name: CI/CD Devops Pipeline
 on:
   push:
     branches:
-      - main
+      - devops
 
 jobs:
   test:
