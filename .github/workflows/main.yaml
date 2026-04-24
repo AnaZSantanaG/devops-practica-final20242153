@@ -44,11 +44,3 @@ jobs:
           context: .
           push: true
           tags: ${{ secrets.DOCKER_USERNAME }}/holamundo-webapp:latest
-
-  deploy:
-    name: Despliegue en Producción (Render)
-    needs: build-and-push
-    runs-on: ubuntu-latest
-    steps:
-      - name: Disparar webhook de Render
-        run: curl -X POST ${{ secrets.RENDER_DEPLOY_HOOK_URL }}
